@@ -20,3 +20,7 @@ What I want to do with FreeMind:
 * Change the project to use Maven (or possibly Gradle), and not have any 3rd-party jar files.
 * Use the latest versions of library dependencies, including the latest JUnit library for unit tests
 * Make it easy for anyone to build the project. Preferably to automate it, so  that it can be build on GitHub.
+
+
+I'm not likely to reach these goals if I don't get help.
+
