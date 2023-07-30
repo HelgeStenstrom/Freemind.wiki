@@ -2,7 +2,7 @@
 
 I'm browsing the files of the project for the first time.
 
-## .not_here files
+## `.not_here` files
 
 There were some problems when I downloaded the project from GitHub, using GitHub Desktop. The problems relate to a couple of files: 
 
@@ -13,11 +13,11 @@ There were some problems when I downloaded the project from GitHub, using GitHub
 
 In my local repository, I have a change: accessories/plugins/MacChanges.java is removed. I'm not sure how it happened. The change is not committed, and it looks as if the file was identical to MacChanges.java.not_here.
 
-## version.properties file
+## `version.properties` file
 
 Local change that was not intentional: version.properties is removed (the change is not committed). This file is present in the remote branch on GitHub, but it's also ignored in the .gitignore file. Should it be removed from Git? 
 
-## build.properties file
+## `build.properties` file
 
 The file contains local file paths that are not relevant except for a couple of individuals.
 
@@ -45,6 +45,9 @@ I haven't found any schema declaration in the files, so it's hard to say what th
 
 In the Freemind 2.0 repository, the Git history from the parent project is lost. (Maybe because that project wasn't a Git project?) The majority of files are from the first commit, by Derek Provance, on 2016-04-10. I would therefore prefer to start from the FreeMind 1.1.0 sources, and incorporate changes from this repository, as needed.
 
+# Original project and Freemind 2.0 project
+
+None of them have active development. The Freemind 2.0 project is more dead than the original project.
 
 ## Development tools
 
@@ -52,3 +55,7 @@ The original authors seems to be using Eclipse. There is evidence in the .gitign
 Dered Provance used IntelliJ, also as evidenced by the .gitignore file.
 
 Both used Ant.
+
+## Java version
+
+Original project, the version 1.1.0 branch, uses Java 11. Freemind 2.0 uses Java 1.8.
