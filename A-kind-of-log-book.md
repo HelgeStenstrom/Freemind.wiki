@@ -46,3 +46,9 @@ I haven't found any schema declaration in the files, so it's hard to say what th
 In the Freemind 2.0 repository, the Git history from the parent project is lost. (Maybe because that project wasn't a Git project?) The majority of files are from the first commit, by Derek Provance, on 2016-04-10. I would therefore prefer to start from the FreeMind 1.1.0 sources, and incorporate changes from this repository, as needed.
 
 
+## Development tools
+
+The original authors seems to be using Eclipse. There is evidence in the .gitignore file.
+Dered Provance used IntelliJ, also as evidenced by the .gitignore file.
+
+Both used Ant.
