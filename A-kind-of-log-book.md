@@ -59,3 +59,6 @@ Both used Ant.
 ## Java version
 
 Original project, the version 1.1.0 branch, uses Java 11. Freemind 2.0 uses Java 1.8.
+
+There is evidence that Freemind 2.0 maintainer may be aware of Freemind 1.1.0, as seen in a comment in build.xml. Or maybe that comment was from the original authors, anticipating version 1.1. Or maybe Freemind 2.0 is really cloned from Freemind 1.1?
+
