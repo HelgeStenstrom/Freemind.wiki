@@ -25,4 +25,24 @@ I think the file should be ignored by .gitignore, and that we instead should hav
 
 * It contains a path to a Kotlin plugin in IntelliJ. Does the project use Kotlin? I think the project should (as a goal) use Maven to build the code, and not have any dependencies to IntelliJ. It should be as easy to build the project using Eclipse or VS Code. (I'm using IntelliJ myself).
 
+* It contains a path to an individual developer's maven repository. But I can't see that the project is using Maven (yet). This kind of explicit path should not be needed inside the repository.
+
+* It has a link to a Java JDK installation. The Java version is 1.8. 
+
+* It has a link to IntelliJ installation on Mac.
+
+The file should probably be removed.
+
+## file `build.xml`
+
+I assume this is the configuration file for Ant. This file should eventually be replaced by the corresponding file for maven (pom.xml).
+
+There are also numerous other xml files that likely are used for Ant. Look, for example, in accessories/plugins. 
+
+I haven't found any schema declaration in the files, so it's hard to say what they represent before I understand the project better.
+
+## Git log
+
+In the Freemind 2.0 repository, the Git history from the parent project is lost. (Maybe because that project wasn't a Git project?) The majority of files are from the first commit, by Derek Provance, on 2016-04-10. I would therefore prefer to start from the FreeMind 1.1.0 sources, and incorporate changes from this repository, as needed.
+
 
